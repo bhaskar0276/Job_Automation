@@ -1,0 +1,6 @@
+beautifulsoup4
+requests
+python-dotenv
+openai==1.43.0
+pyyaml
+python-dotenv
